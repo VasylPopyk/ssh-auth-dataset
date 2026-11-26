@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# Data: only the synthetic sample is committed
+data/*
+!data/sample_auth_export.csv
